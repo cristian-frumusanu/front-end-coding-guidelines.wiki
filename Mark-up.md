@@ -1,5 +1,5 @@
 General advices ([source](https://make.wordpress.org/core/handbook/best-practices/coding-standards/html/)):
-* when writing standard-HTML, try to validate it with the [W3C Validator](http://validator.w3.org/);
+* when writing HTML, try to validate it with the [W3C Validator](http://validator.w3.org/);
 * use 4-spaces tabs;
 * all tags and attributes must be written in lowercase: `<h1></h1>` not `<H1></H1>`;
 * for tags that are self-closing, the forward slash should have exactly one space preceding it: `<br />`, `<img src="" alt="" />`;
