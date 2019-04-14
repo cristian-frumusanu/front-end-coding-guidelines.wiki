@@ -701,7 +701,7 @@ computed: {
 
 
 
-# [Quoted attribute values STRONGLY RECOMMENDED](https://vuejs.org/v2/style-guide/#Quoted-attribute-values-strongly-recommended)
+# [Quoted attribute values](https://vuejs.org/v2/style-guide/#Quoted-attribute-values-strongly-recommended)
 **Non-empty HTML attribute values should always be inside quotes (single or double, whichever is not used in JS).**\
 While attribute values without any spaces are not required to have quotes in HTML, this practice often leads to avoiding spaces, making attribute values less readable.
 ```HTML
