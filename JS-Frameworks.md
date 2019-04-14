@@ -289,3 +289,181 @@ Also note that if you’ve already invested heavily in kebab-case, consistency w
 <!-- Everywhere -->
 <my-component></my-component>
 ```
+
+## [Component name casing in JS/JSX](https://vuejs.org/v2/style-guide/#Component-name-casing-in-JS-JSX-strongly-recommended)
+Component names in JS/JSX should always be PascalCase, though they may be kebab-case inside strings for simpler applications that only use global component registration through Vue.component.
+```javascript
+// Bad
+Vue.component('myComponent', {
+  // ...
+})
+
+import myComponent from './MyComponent.vue'
+
+export default {
+  name: 'myComponent',
+  // ...
+}
+
+export default {
+  name: 'my-component',
+  // ...
+}
+```
+```javascript
+// Good
+Vue.component('MyComponent', {
+  // ...
+})
+
+Vue.component('my-component', {
+  // ...
+})
+
+import MyComponent from './MyComponent.vue'
+
+export default {
+  name: 'MyComponent',
+  // ...
+}
+```
+
+## [Full-word component names](https://vuejs.org/v2/style-guide/#Full-word-component-names-strongly-recommended)
+Component names should prefer full words over abbreviations.
+
+The autocompletion in editors makes the cost of writing longer names very low, while the clarity they provide is invaluable. Uncommon abbreviations, in particular, should always be avoided.
+```
+// Bad
+components/
+|- SdSettings.vue
+|- UProfOpts.vue
+```
+```
+// Good
+components/
+|- StudentDashboardSettings.vue
+|- UserProfileOptions.vue
+```
+
+## [Prop name casing](https://vuejs.org/v2/style-guide/#Prop-name-casing-strongly-recommended)
+Prop names should always use camelCase during declaration, but kebab-case in templates and JSX.
+
+We’re simply following the conventions of each language. Within JavaScript, camelCase is more natural. Within HTML, kebab-case is.
+```javascript
+// Bad
+props: {
+  'greeting-text': String
+}
+```
+```HTML
+<WelcomeMessage greetingText="hi"/>
+```
+```javascript
+// Good
+props: {
+  greetingText: String
+}
+```
+```HTML
+<WelcomeMessage greeting-text="hi"/>
+```
+
+## [Multi-attribute elements](https://vuejs.org/v2/style-guide/#Multi-attribute-elements-strongly-recommended)
+Elements with multiple attributes should span multiple lines, with one attribute per line.
+
+In JavaScript, splitting objects with multiple properties over multiple lines is widely considered a good convention, because it’s much easier to read. Our templates and JSX deserve the same consideration.
+```HTML
+// Bad
+<img src="https://vuejs.org/images/logo.png" alt="Vue Logo">
+<MyComponent foo="a" bar="b" baz="c"/>
+```
+```HTML
+// Good
+<img
+  src="https://vuejs.org/images/logo.png"
+  alt="Vue Logo"
+>
+<MyComponent
+  foo="a"
+  bar="b"
+  baz="c"
+/>
+```
+
+## [Element attribute order](https://vuejs.org/v2/style-guide/#Element-attribute-order-recommended)
+The attributes of elements (including components) should be ordered consistently.
+
+This is the default order we recommend for component options. They’re split into categories, so you’ll know where to add custom attributes and directives.
+
+1. Definition (provides the component options)
+    - `is`
+2. List Rendering (creates multiple variations of the same element)
+    - `v-for`
+3. Conditionals (whether the element is rendered/shown)
+    - `v-if`
+    - `v-else-if`
+    - `v-else`
+    - `v-show`
+    - `v-cloak`
+4. Render Modifiers (changes the way the element renders)
+    - `v-pre`
+    - `v-once`
+5. Global Awareness (requires knowledge beyond the component)
+    - `id`
+    - `class`
+6. Unique Attributes (attributes that require unique values)
+    - `ref`
+    - `key`
+    - `slot`
+7. Two-Way Binding (combining binding and events)
+    - `v-model`
+8. Other Attributes (all unspecified bound & unbound attributes)
+9. Events (component event listeners)
+    - `v-on`
+10. Content (overrides the content of the element)
+    - `v-html`
+    - `v-text`
+
+## [Single-file component top-level element order](https://vuejs.org/v2/style-guide/#Single-file-component-top-level-element-order-recommended)
+Single-file components should always order `<script>`, `<template>`, and `<style>` tags consistently, with `<style>` last, because at least one of the other two is always necessary.
+
+```HTML
+// Bad (style/script/template)
+<style>/* ... */</style>
+<script>/* ... */</script>
+<template>...</template>
+
+// Inconsistency in order between ComponentA and ComponentB
+<!-- ComponentA.vue -->
+<script>/* ... */</script>
+<template>...</template>
+<style>/* ... */</style>
+
+<!-- ComponentB.vue -->
+<template>...</template>
+<script>/* ... */</script>
+<style>/* ... */</style>
+```
+```HTML
+// Good
+<!-- ComponentA.vue -->
+<script>/* ... */</script>
+<template>...</template>
+<style>/* ... */</style>
+
+<!-- ComponentB.vue -->
+<script>/* ... */</script>
+<template>...</template>
+<style>/* ... */</style>
+
+// Or
+<!-- ComponentA.vue -->
+<template>...</template>
+<script>/* ... */</script>
+<style>/* ... */</style>
+
+<!-- ComponentB.vue -->
+<template>...</template>
+<script>/* ... */</script>
+<style>/* ... */</style>
+```
