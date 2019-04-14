@@ -1,4 +1,6 @@
-General advices ([source](https://make.wordpress.org/core/handbook/best-practices/coding-standards/html/)):
+Source: [HTML Coding Standards](https://make.wordpress.org/core/handbook/best-practices/coding-standards/html/)
+
+General advices:
 * when writing HTML, try to validate it with the [W3C Validator](http://validator.w3.org/);
 * use 4-spaces tabs;
 * all tags and attributes must be written in lowercase: `<h1></h1>` not `<H1></H1>`;
