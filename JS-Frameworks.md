@@ -2,6 +2,33 @@ Source: [Vue.js Style Guide](https://vuejs.org/v2/style-guide/)
 
 Here are some (hopefully) generally applicable rules for writing components in JavaScript frameworks (but at the time of writing, focused on the Vue.js framework).
 
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of contents**
+
+- [Multi-word component names](#multi-word-component-names)
+- [Component style scoping](#component-style-scoping)
+- [Component files](#component-files)
+- [Single-file component filename casing](#single-file-component-filename-casing)
+- [Base component names](#base-component-names)
+- [Single-instance component names](#single-instance-component-names)
+- [Tightly coupled component names](#tightly-coupled-component-names)
+- [Order of words in component names](#order-of-words-in-component-names)
+- [Self-closing components](#self-closing-components)
+- [Component name casing in templates](#component-name-casing-in-templates)
+- [Component name casing in JS/JSX](#component-name-casing-in-jsjsx)
+- [Full-word component names](#full-word-component-names)
+- [Prop name casing](#prop-name-casing)
+- [Multi-attribute elements](#multi-attribute-elements)
+- [Component/instance options order (adapted)](#componentinstance-options-order-adapted)
+- [Element attribute order](#element-attribute-order)
+- [Single-file component top-level element order](#single-file-component-top-level-element-order)
+- [Simple expressions in templates](#simple-expressions-in-templates)
+- [Simple computed properties](#simple-computed-properties)
+- [Quoted attribute values](#quoted-attribute-values)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+___
 
 
 

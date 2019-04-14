@@ -1,6 +1,37 @@
 Source: [Stylesheets Claws](https://guides.pixelgrade.com/development-guides/stylesheets-claws/). \
 The following is intented for code written using the SCSS preprocessor.
 
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of contents**
+
+- [Syntax and Formatting](#syntax-and-formatting)
+  - [SINGLE DECLARATIONS](#single-declarations)
+  - [DECLARATION ORDER](#declaration-order)
+  - [SHORTHAND NOTATION](#shorthand-notation)
+- [Commenting](#commenting)
+- [Dealing with specificity](#dealing-with-specificity)
+  - [SELECTING IDS](#selecting-ids)
+  - [MAYBE IT'S NOT THAT !IMPORTANT](#maybe-its-not-that-important)
+  - [SAFELY INCREASING SPECIFICITY](#safely-increasing-specificity)
+  - [MIXINS AND @EXTEND](#mixins-and-extend)
+- [Architecture](#architecture)
+  - [FOLDER STRUCTURE](#folder-structure)
+  - [NAMING CONVENTIONS](#naming-conventions)
+    - [Objects: o-](#objects-o-)
+    - [Components: c-](#components-c-)
+    - [Utility: u-](#utility-u-)
+    - [State: is-, has-](#state-is--has-)
+    - [JavaSript Hooks: js-](#javasript-hooks-js-)
+    - [Naming conventions](#naming-conventions)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+___
+
+
+
+
+
 # Syntax and Formatting
 * Use soft-tabs with a four space indent. Spaces are the only way to guarantee code renders the same in any person’s environment.
     ```SCSS

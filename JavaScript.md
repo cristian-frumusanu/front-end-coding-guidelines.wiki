@@ -1,5 +1,35 @@
 Source: [JavaScript Coding Standards](https://make.wordpress.org/core/handbook/best-practices/coding-standards/javascript/)
 
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of contents**
+
+- [Spacing](#spacing)
+  - [Objects](#objects)
+  - [Arrays and Function Calls](#arrays-and-function-calls)
+  - [Examples of good spacing:](#examples-of-good-spacing)
+- [Indentation and Line Breaks](#indentation-and-line-breaks)
+  - [Blocks and Curly Braces](#blocks-and-curly-braces)
+  - [Multi-line Statements](#multi-line-statements)
+- [Assignments and Globals](#assignments-and-globals)
+  - [Declaring Variables with const and let](#declaring-variables-with-const-and-let)
+  - [Naming Conventions](#naming-conventions)
+  - [Abbreviations and Acronyms](#abbreviations-and-acronyms)
+  - [Class Definitions](#class-definitions)
+  - [Constants](#constants)
+- [Comments](#comments)
+- [Equality](#equality)
+- [Type Checks](#type-checks)
+- [Strings](#strings)
+- [Switch Statements](#switch-statements)
+- [Best practices](#best-practices)
+  - [Arrays](#arrays)
+  - [Objects](#objects-1)
+  - [Iteration](#iteration)
+  - [Underscore.js Collection Functions](#underscorejs-collection-functions)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+___
 
 
 
