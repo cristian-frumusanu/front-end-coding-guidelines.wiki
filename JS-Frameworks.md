@@ -714,3 +714,5 @@ While attribute values without any spaces are not required to have quotes in HTM
 <input type="text">
 <AppSidebar :style="{ width: sidebarWidth + 'px' }" />
 ```
+---
+To be considered: [eslint-plugin-vue](https://github.com/vuejs/eslint-plugin-vue).
